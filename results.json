@@ -1,0 +1,445 @@
+{
+ "raw_shape": [
+  36275,
+  19
+ ],
+ "missing": 0,
+ "dup_rows_wo_id": 10275,
+ "dup_id": 0,
+ "invalid_dates": 37,
+ "zero_nights": 78,
+ "zero_price": 545,
+ "price_outliers_iqr": 1692,
+ "lead_outliers_iqr": 1331,
+ "clean_shape": [
+  36238,
+  28
+ ],
+ "class_counts": {
+  "Not_Canceled": 24360,
+  "Canceled": 11878
+ },
+ "cancel_rate": 0.3277774711628677,
+ "desc": [
+  {
+   "index": "no_of_adults",
+   "count": 36238.0,
+   "mean": 1.85,
+   "std": 0.52,
+   "min": 0.0,
+   "25%": 2.0,
+   "50%": 2.0,
+   "75%": 2.0,
+   "max": 4.0
+  },
+  {
+   "index": "no_of_children",
+   "count": 36238.0,
+   "mean": 0.11,
+   "std": 0.4,
+   "min": 0.0,
+   "25%": 0.0,
+   "50%": 0.0,
+   "75%": 0.0,
+   "max": 10.0
+  },
+  {
+   "index": "total_nights",
+   "count": 36238.0,
+   "mean": 3.01,
+   "std": 1.79,
+   "min": 0.0,
+   "25%": 2.0,
+   "50%": 3.0,
+   "75%": 4.0,
+   "max": 24.0
+  },
+  {
+   "index": "lead_time",
+   "count": 36238.0,
+   "mean": 85.28,
+   "std": 85.95,
+   "min": 0.0,
+   "25%": 17.0,
+   "50%": 57.0,
+   "75%": 126.0,
+   "max": 443.0
+  },
+  {
+   "index": "avg_price_per_room",
+   "count": 36238.0,
+   "mean": 103.44,
+   "std": 35.08,
+   "min": 0.0,
+   "25%": 80.3,
+   "50%": 99.45,
+   "75%": 120.0,
+   "max": 540.0
+  },
+  {
+   "index": "no_of_special_requests",
+   "count": 36238.0,
+   "mean": 0.62,
+   "std": 0.79,
+   "min": 0.0,
+   "25%": 0.0,
+   "50%": 0.0,
+   "75%": 1.0,
+   "max": 5.0
+  }
+ ],
+ "rate_segment": {
+  "Aviation": 0.296,
+  "Complementary": 0.0,
+  "Corporate": 0.1094,
+  "Offline": 0.2997,
+  "Online": 0.3651
+ },
+ "rate_requests": {
+  "0": 0.4324,
+  "1": 0.2377,
+  "2": 0.146,
+  "3": 0.0,
+  "4": 0.0,
+  "5": 0.0
+ },
+ "rate_month": {
+  "1": 0.0237,
+  "2": 0.2537,
+  "3": 0.2969,
+  "4": 0.3637,
+  "5": 0.3649,
+  "6": 0.4031,
+  "7": 0.45,
+  "8": 0.3902,
+  "9": 0.3336,
+  "10": 0.3536,
+  "11": 0.2936,
+  "12": 0.1331
+ },
+ "rate_year": {
+  "2017": 0.1475,
+  "2018": 0.3673
+ },
+ "rate_repeat": {
+  "0": 0.3359,
+  "1": 0.0162
+ },
+ "rate_parking": {
+  "0": 0.335,
+  "1": 0.1017
+ },
+ "lead_median": {
+  "Canceled": 122.0,
+  "Not_Canceled": 39.0
+ },
+ "price_mean": {
+  "Canceled": 110.61,
+  "Not_Canceled": 99.94
+ },
+ "corr_target": {
+  "lead_time": 0.439,
+  "no_of_special_requests": -0.253,
+  "arrival_year": 0.18,
+  "avg_price_per_room": 0.143,
+  "repeated_guest": -0.107,
+  "total_nights": 0.103,
+  "no_of_week_nights": 0.093,
+  "total_guests": 0.09
+ },
+ "fs_top": [
+  {
+   "fitur": "lead_time",
+   "MI": 0.1296,
+   "RF_importance": 0.2728,
+   "rank_MI": 1.0,
+   "rank_RF": 1.0,
+   "avg_rank": 1.0
+  },
+  {
+   "fitur": "avg_price_per_room",
+   "MI": 0.0885,
+   "RF_importance": 0.1053,
+   "rank_MI": 2.0,
+   "rank_RF": 2.0,
+   "avg_rank": 2.0
+  },
+  {
+   "fitur": "no_of_special_requests",
+   "MI": 0.0415,
+   "RF_importance": 0.1025,
+   "rank_MI": 4.0,
+   "rank_RF": 3.0,
+   "avg_rank": 3.5
+  },
+  {
+   "fitur": "price_per_person",
+   "MI": 0.0867,
+   "RF_importance": 0.0936,
+   "rank_MI": 3.0,
+   "rank_RF": 4.0,
+   "avg_rank": 3.5
+  },
+  {
+   "fitur": "arrival_month",
+   "MI": 0.0288,
+   "RF_importance": 0.0709,
+   "rank_MI": 5.0,
+   "rank_RF": 6.0,
+   "avg_rank": 5.5
+  },
+  {
+   "fitur": "total_nights",
+   "MI": 0.0093,
+   "RF_importance": 0.0387,
+   "rank_MI": 7.0,
+   "rank_RF": 8.0,
+   "avg_rank": 7.5
+  },
+  {
+   "fitur": "arrival_year",
+   "MI": 0.0221,
+   "RF_importance": 0.0236,
+   "rank_MI": 6.0,
+   "rank_RF": 11.0,
+   "avg_rank": 8.5
+  },
+  {
+   "fitur": "arrival_date",
+   "MI": 0.005,
+   "RF_importance": 0.0715,
+   "rank_MI": 13.0,
+   "rank_RF": 5.0,
+   "avg_rank": 9.0
+  },
+  {
+   "fitur": "market_segment_type_Online",
+   "MI": 0.0063,
+   "RF_importance": 0.0229,
+   "rank_MI": 11.0,
+   "rank_RF": 12.0,
+   "avg_rank": 11.5
+  },
+  {
+   "fitur": "no_of_week_nights",
+   "MI": 0.0036,
+   "RF_importance": 0.0328,
+   "rank_MI": 18.0,
+   "rank_RF": 9.0,
+   "avg_rank": 13.5
+  }
+ ],
+ "fs_dropped_dummies": [
+  "has_children",
+  "room_type_reserved_Room_Type 6",
+  "room_type_reserved_Room_Type 5",
+  "room_type_reserved_Room_Type 2",
+  "room_type_reserved_Room_Type 7",
+  "market_segment_type_Aviation",
+  "type_of_meal_plan_Meal Plan 3",
+  "room_type_reserved_Room_Type 3"
+ ],
+ "fs_dropped": [
+  "has_children"
+ ],
+ "features_selected": [
+  "no_of_adults",
+  "no_of_children",
+  "no_of_weekend_nights",
+  "no_of_week_nights",
+  "lead_time",
+  "arrival_year",
+  "arrival_month",
+  "arrival_date",
+  "arrival_dow",
+  "no_of_previous_cancellations",
+  "no_of_previous_bookings_not_canceled",
+  "avg_price_per_room",
+  "no_of_special_requests",
+  "total_nights",
+  "total_guests",
+  "price_per_person",
+  "required_car_parking_space",
+  "repeated_guest",
+  "type_of_meal_plan",
+  "room_type_reserved",
+  "market_segment_type"
+ ],
+ "n_features_before": 22,
+ "n_features_after": 21,
+ "models": {
+  "Logistic Regression": {
+   "cv_f1_default": 0.6794,
+   "cv_f1_tuned": 0.6803,
+   "best_params": {
+    "m__C": 100
+   },
+   "accuracy": 0.8062913907284768,
+   "precision": 0.7394088669950739,
+   "recall": 0.6317340067340067,
+   "f1": 0.681343622333182,
+   "auc": 0.863352842878705,
+   "mcc": 0.5468984057322916,
+   "cm": [
+    [
+     4343,
+     529
+    ],
+    [
+     875,
+     1501
+    ]
+   ]
+  },
+  "Random Forest": {
+   "cv_f1_default": 0.8322,
+   "cv_f1_tuned": 0.8362,
+   "best_params": {
+    "m__n_estimators": 200,
+    "m__min_samples_leaf": 1,
+    "m__max_features": 0.5,
+    "m__max_depth": 30
+   },
+   "accuracy": 0.9021799116997793,
+   "precision": 0.8644512461740271,
+   "recall": 0.8320707070707071,
+   "f1": 0.8479519622560583,
+   "auc": 0.9553753704256577,
+   "mcc": 0.7761937597030482,
+   "cm": [
+    [
+     4562,
+     310
+    ],
+    [
+     399,
+     1977
+    ]
+   ]
+  },
+  "XGBoost": {
+   "cv_f1_default": 0.827,
+   "cv_f1_tuned": 0.8224,
+   "best_params": {
+    "m__subsample": 0.8,
+    "m__n_estimators": 400,
+    "m__max_depth": 6,
+    "m__learning_rate": 0.05,
+    "m__colsample_bytree": 0.7
+   },
+   "accuracy": 0.8901766004415012,
+   "precision": 0.8568202348690154,
+   "recall": 0.7984006734006734,
+   "f1": 0.8265795206971678,
+   "auc": 0.9518833656764691,
+   "mcc": 0.7473668878015725,
+   "cm": [
+    [
+     4555,
+     317
+    ],
+    [
+     479,
+     1897
+    ]
+   ]
+  }
+ },
+ "n_train": 28990,
+ "n_test": 7248,
+ "best_model": "Random Forest",
+ "best_importance": {
+  "lead_time": 0.3176,
+  "avg_price_per_room": 0.118,
+  "no_of_special_requests": 0.0891,
+  "price_per_person": 0.0832,
+  "arrival_date": 0.0629,
+  "arrival_month": 0.0614,
+  "market_segment_type_Online": 0.0489,
+  "total_nights": 0.0333,
+  "arrival_dow": 0.0323,
+  "no_of_week_nights": 0.0291,
+  "no_of_weekend_nights": 0.0227,
+  "arrival_year": 0.0194
+ },
+ "threshold": [
+  {
+   "t": 0.2,
+   "precision": 0.6851909344923937,
+   "recall": 0.9288720538720538,
+   "f1": 0.7886367696980525
+  },
+  {
+   "t": 0.25,
+   "precision": 0.7310924369747899,
+   "recall": 0.9154040404040404,
+   "f1": 0.8129321622126705
+  },
+  {
+   "t": 0.3,
+   "precision": 0.7704976727533118,
+   "recall": 0.9057239057239057,
+   "f1": 0.832656219771716
+  },
+  {
+   "t": 0.35,
+   "precision": 0.8038916444105303,
+   "recall": 0.8867845117845118,
+   "f1": 0.8433059835901541
+  },
+  {
+   "t": 0.4,
+   "precision": 0.8259481037924151,
+   "recall": 0.8707912457912458,
+   "f1": 0.8477770948576111
+  },
+  {
+   "t": 0.45,
+   "precision": 0.8452181208053692,
+   "recall": 0.8480639730639731,
+   "f1": 0.8466386554621849
+  },
+  {
+   "t": 0.5,
+   "precision": 0.8644512461740271,
+   "recall": 0.8320707070707071,
+   "f1": 0.8479519622560583
+  },
+  {
+   "t": 0.55,
+   "precision": 0.886896551724138,
+   "recall": 0.8118686868686869,
+   "f1": 0.8477257745550428
+  },
+  {
+   "t": 0.6,
+   "precision": 0.9039961013645225,
+   "recall": 0.7807239057239057,
+   "f1": 0.8378500451671184
+  },
+  {
+   "t": 0.65,
+   "precision": 0.9225941422594143,
+   "recall": 0.7424242424242424,
+   "f1": 0.8227611940298507
+  },
+  {
+   "t": 0.7,
+   "precision": 0.9367720465890182,
+   "recall": 0.7108585858585859,
+   "f1": 0.8083273510409189
+  },
+  {
+   "t": 0.75,
+   "precision": 0.9464604402141582,
+   "recall": 0.6696127946127947,
+   "f1": 0.7843233916687208
+  },
+  {
+   "t": 0.8,
+   "precision": 0.96,
+   "recall": 0.6262626262626263,
+   "f1": 0.7580234335201222
+  }
+ ]
+}
